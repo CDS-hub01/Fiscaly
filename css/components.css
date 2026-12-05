@@ -37,7 +37,6 @@
 .theme-toggle:active { transform: scale(0.97); }
 .theme-toggle span { font-size: 12px; }
 
-
 .header-user {
   display: flex;
   align-items: center;
@@ -71,4 +70,54 @@
 .sign-out-button:disabled {
   cursor: wait;
   opacity: 0.65;
+}
+
+/* Account and appearance controls shown inside the mobile navigation menu. */
+.mobile-menu-account {
+  display: none;
+}
+
+.mobile-menu-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.mobile-menu-profile-details {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.mobile-menu-profile-details strong,
+.mobile-menu-profile-details span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobile-menu-profile-details strong {
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.mobile-menu-profile-details span {
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.mobile-menu-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.mobile-menu-actions .theme-toggle,
+.mobile-menu-actions .sign-out-button {
+  width: 100%;
+  min-height: 40px;
+  justify-content: center;
+  padding: 8px 10px;
+  font-size: 12px;
 }

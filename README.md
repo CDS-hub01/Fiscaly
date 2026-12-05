@@ -10,6 +10,7 @@ Fiscaly is a frontend portfolio project exploring how a personal finance dashboa
 
 - Responsive dashboard layout for desktop, tablet, and mobile screens.
 - Mobile hamburger navigation with a slide-down menu.
+- Mobile menu includes the demo profile name, initials, theme switch, and switch-profile action.
 - Light and dark themes, with the selected theme remembered in the browser.
 - Create a local demo profile with a display name and email address.
 - Continue with a demo profile saved in the same browser.

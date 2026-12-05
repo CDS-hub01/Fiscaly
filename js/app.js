@@ -6,7 +6,7 @@ import { renderCashflowChart } from "./charts.js";
 import { getCurrentProfile, signOutCurrentProfile } from "./auth-session.js";
 import { renderUserProfile } from "./profile.js";
 
-const signOutButton = document.getElementById("sign-out-button");
+const signOutButtons = document.querySelectorAll("[data-sign-out]");
 
 const initializeApp = () => {
   const profile = getCurrentProfile();
@@ -19,9 +19,11 @@ const initializeApp = () => {
   renderDashboard(financialData);
   renderCashflowChart(financialData.cashflow);
 
-  signOutButton.addEventListener("click", () => {
-    signOutCurrentProfile();
-    window.location.replace("./auth.html");
+  signOutButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      signOutCurrentProfile();
+      window.location.replace("./auth.html");
+    });
   });
 };
 

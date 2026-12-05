@@ -14,7 +14,7 @@
 <aside class="sidebar">
 <div class="sidebar-header">
 <a class="brand" href="#overview">fiscaly<span>.</span></a>
-<button class="menu-toggle" id="mobile-menu-toggle" type="button" title="Open navigation" data-menu-state="closed">
+<button class="menu-toggle" id="mobile-menu-toggle" type="button" title="Open navigation" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation" data-menu-state="closed">
 <span></span><span></span><span></span>
 <span class="visually-hidden" id="menu-toggle-label">Open navigation</span>
 </button>
@@ -26,12 +26,29 @@
 <a class="nav-link" href="#investments">Investments</a>
 <a class="nav-link" href="#goals">Goals and savings</a>
 <a class="nav-link" href="#analytics">Analytics</a>
+
+<div class="mobile-menu-account">
+<div class="mobile-menu-profile">
+<div class="avatar" id="mobile-menu-avatar">--</div>
+<div class="mobile-menu-profile-details">
+<strong id="mobile-menu-user-name">Loading account...</strong>
+<span id="mobile-menu-user-email"></span>
+</div>
+</div>
+<div class="mobile-menu-actions">
+<button class="theme-toggle" id="mobile-theme-toggle" type="button" title="Switch theme" data-theme-toggle>
+<span id="mobile-theme-icon" data-theme-icon>☾</span>
+<span id="mobile-theme-label" data-theme-label>Dark mode</span>
+</button>
+<button class="sign-out-button" id="mobile-sign-out-button" type="button" data-sign-out>Switch profile</button>
+</div>
+</div>
 </nav>
 <div class="sidebar-bottom">
 <p class="account-label">PERSONAL ACCOUNT</p>
 <div class="account-info">
 <div class="avatar" id="sidebar-avatar">--</div>
-<div><strong id="sidebar-user-name">Loading account...</strong><span id="sidebar-user-email"> </span></div>
+<div><strong id="sidebar-user-name">Loading account...</strong><span id="sidebar-user-email"></span></div>
 </div>
 </div>
 </aside>
@@ -40,11 +57,14 @@
 <div><p class="eyebrow">PERSONAL FINANCE</p><h1>Overview</h1></div>
 <div class="topbar-actions">
 <span class="date-label" id="current-date"></span>
-<button class="theme-toggle" id="theme-toggle" type="button" title="Switch theme"><span id="theme-icon">☾</span><span id="theme-label">Dark mode</span></button>
+<button class="theme-toggle" id="theme-toggle" type="button" title="Switch theme" data-theme-toggle>
+<span id="theme-icon" data-theme-icon>☾</span>
+<span id="theme-label" data-theme-label>Dark mode</span>
+</button>
 <div class="header-user">
 <div class="avatar" id="header-avatar">--</div>
 <strong id="header-user-name">Loading...</strong>
-<button class="sign-out-button" id="sign-out-button" type="button">Switch profile</button>
+<button class="sign-out-button" id="sign-out-button" type="button" data-sign-out>Switch profile</button>
 </div>
 </div>
 </header>

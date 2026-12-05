@@ -3,6 +3,9 @@ const sidebarUserName = document.getElementById("sidebar-user-name");
 const sidebarUserEmail = document.getElementById("sidebar-user-email");
 const headerAvatar = document.getElementById("header-avatar");
 const headerUserName = document.getElementById("header-user-name");
+const mobileMenuAvatar = document.getElementById("mobile-menu-avatar");
+const mobileMenuUserName = document.getElementById("mobile-menu-user-name");
+const mobileMenuUserEmail = document.getElementById("mobile-menu-user-email");
 const welcomeUserName = document.getElementById("welcome-user-name");
 
 const getInitials = (name) => {
@@ -18,7 +21,13 @@ export const renderUserProfile = (profile) => {
   sidebarAvatar.textContent = initials;
   sidebarUserName.textContent = displayName;
   sidebarUserEmail.textContent = profile.email;
+
   headerAvatar.textContent = initials;
   headerUserName.textContent = displayName;
+
+  mobileMenuAvatar.textContent = initials;
+  mobileMenuUserName.textContent = displayName;
+  mobileMenuUserEmail.textContent = profile.email;
+
   welcomeUserName.textContent = firstName;
 };
