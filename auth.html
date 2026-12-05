@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a local Fiscaly demo profile or continue with one saved in this browser.">
+  <meta name="theme-color" content="#f5f6f3">
+  <title>Welcome to Fiscaly</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script type="module" src="js/auth.js"></script>
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-intro">
+      <a class="brand auth-brand" href="./auth.html">fiscaly<span>.</span></a>
+      <p class="eyebrow">A CLEARER VIEW OF YOUR MONEY</p>
+      <h1>Make room for better money decisions.</h1>
+      <p class="auth-intro-copy">Create a local demo profile to personalize your finance dashboard. No account service or bank connection is involved.</p>
+      <div class="auth-note">
+        <span class="auth-note-mark">F</span>
+        <div>
+          <strong>Your finances, clearly.</strong>
+          <span>One place to explore your money dashboard.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-card" id="auth-card">
+      <div class="auth-card-heading">
+        <p class="eyebrow" id="auth-kicker">GET STARTED</p>
+        <h2 id="auth-title">Create your demo profile</h2>
+        <p id="auth-description">Add your name and email to personalize this browser's dashboard.</p>
+      </div>
+
+      <form id="auth-form" novalidate>
+        <div class="auth-field" id="full-name-field">
+          <label for="full-name">Your name</label>
+          <input id="full-name" name="fullName" type="text" autocomplete="name" maxlength="80" placeholder="e.g. Jordan Davis" required>
+        </div>
+
+        <div class="auth-field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
+        </div>
+
+        <button class="auth-submit" id="auth-submit" type="submit">Create demo profile</button>
+        <p class="auth-feedback" id="auth-feedback" data-state="idle"></p>
+      </form>
+
+      <div class="auth-mode-switch">
+        <span id="mode-switch-text">Already saved a profile here?</span>
+        <button id="mode-switch-button" type="button">Continue with profile</button>
+      </div>
+
+      <p class="auth-disclaimer">Demo only: profiles are saved in this browser. There are no passwords or secure accounts. Do not enter real banking details or sensitive financial information. Dashboard figures are shared sample data.</p>
+    </section>
+  </main>
+</body>
+</html>
