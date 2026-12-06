@@ -28,6 +28,20 @@ Fiscaly is a frontend portfolio project exploring how a personal finance dashboa
 
 No React, frontend framework, backend, database, authentication provider, package manager, or API key is required.
 
+## Application architecture
+
+Fiscaly separates page structure, styling, application behaviour, and sample data so each part has a clear responsibility.
+
+| Layer | Responsibility |
+|---|---|
+| HTML pages | Provide the dashboard and local demo-profile entry points |
+| CSS modules | Define shared design tokens, components, responsive layouts, and the profile page |
+| Application entry point | Coordinates dashboard initialization and connects the feature modules |
+| Profile modules | Create, retrieve, switch, and display local demo profiles |
+| Theme and navigation modules | Manage theme preferences and responsive menu interactions |
+| Dashboard and chart modules | Render sample financial summaries, spending categories, transactions, and cash-flow bars |
+| Demo data module | Supplies the illustrative financial figures |
+
 ## Run the project locally
 
 Because this project uses JavaScript ES modules, open it through a local web server rather than using a `file://` URL.
@@ -55,6 +69,15 @@ Fiscaly's profile flow is intentionally frontend-only:
 ## Financial data
 
 The balances, income, expenses, spending categories, chart values, and transactions are illustrative sample data stored in `js/data/demo-data.js`. They are shared demo figures, not separate financial records for each profile. Fiscaly does not connect to banks, process payments, execute trades, or provide financial advice.
+
+## Accessibility and responsive behaviour
+
+- The stylesheet includes responsive breakpoints for tablet and mobile layouts.
+- The CSS includes reduced-motion preferences for visitors who request less animation.
+- Navigation supports keyboard interaction through standard links and buttons.
+- Form fields use associated labels and appropriate input types.
+
+These are implementation details, not a claim of full accessibility certification. Further testing with keyboard-only navigation, screen readers, zoom, and high-contrast settings remains worthwhile.
 
 ## Project structure
 
@@ -99,6 +122,15 @@ fiscaly/
 - Editable demo transactions, categories, and savings goals.
 - More accessibility and cross-browser testing.
 - Optional backend and database integration as a separate future learning stage.
+
+## Security notes
+
+- The repository's `.gitignore` excludes `.env` and `.env.*` files while allowing an `.env.example` template.
+- The current project does not require API credentials or external service keys.
+- Demo profile details are stored in browser storage and are not protected account records.
+- No passwords or sensitive financial information should be entered into this demonstration.
+
+These checks describe the current frontend implementation. They do not make the demo suitable for real financial data or production account management.
 
 ## Author
 
